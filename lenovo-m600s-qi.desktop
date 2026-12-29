@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Lenovo Legion M600s Qi
+Comment=Configure Lenovo Legion M600s Qi mouse and monitor battery
+Exec=lenovo-m600s-qi
+Icon=lenovo-m600s-qi
+Categories=Utility;Settings;HardwareSettings;
+Terminal=false

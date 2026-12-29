@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+APPDIR="${APPDIR:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)}"
+export PYTHONPATH="$APPDIR/usr/share/lenovo-m600s-qi${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 "$APPDIR/usr/share/lenovo-m600s-qi/m600s_app.py" "$@"
